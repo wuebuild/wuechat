@@ -1,0 +1,40 @@
+# --- Dependencies
+node_modules/
+
+# --- Turbo cache
+.turbo/
+
+# --- Build / Output
+dist/
+build/
+.next/
+out/
+.storybook-out/
+storybook-static/
+coverage/
+.cache/
+.eslintcache
+
+# --- Env (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# --- Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- OS/Editor junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# --- Misc
+*.local
+*.tsbuildinfo

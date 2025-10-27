@@ -1,0 +1,15 @@
+{
+    "name": "@wuechat/types",
+    "version": "0.0.1",
+    "private": true,
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+    "scripts": {
+        "build": "tsc -p tsconfig.json",
+        "dev": "tsc -w -p tsconfig.json",
+        "lint": "echo noop",
+        "typecheck": "tsc -p tsconfig.json --noEmit"
+    },
+    "devDependencies": { "typescript": "^5.6.0" }
+}
